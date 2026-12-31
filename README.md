@@ -1,30 +1,23 @@
-👋 Welcome to my GitHub profile! I'm Asit Rohan Dass, a passionate software engineer and technology enthusiast with a deep love for crafting elegant solutions to complex problems.
+[![I build software that picks up where it crashed. Illustrated portrait of Asit Rohan Dass.](assets/banner.png)](https://portfolio-asitdass.vercel.app)
 
-💼 Professional Journey:
-With 1 year of hands-on experience in the software development industry, I've had the privilege to work on diverse projects that have sharpened my skills in various technologies, including:
+I'm Asit, a full-stack and AI engineer at Edmingle, a learning platform. I work on RAG pipelines, LLM features and the backend that keeps them running.
 
-- JavaScript
-- Ember.js
-- PHP
-- MySQL
-- Git & GitHub
-- React.js
-- Next.js
-- MVC Architecture
-- And many more...
+My work code is private, so I rebuilt the ideas behind it as small demos. **[Crash a worker and see what happens](https://portfolio-asitdass.vercel.app)**
 
-My experience ranges from creating a comprehensive examination platform for students to implementing a notification system via email and developing a certificate management system. These projects have not only enriched my technical expertise but also enhanced my problem-solving abilities.
+### Projects you can read
 
-🚀 Passion for Technology:
-I'm an avid follower of the latest technological trends and innovations. My enthusiasm for technology fuels my drive to stay up-to-date with emerging technologies and explore new horizons in the ever-evolving tech landscape.
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[Debug Bro](https://github.com/asitdass/debug-bro-reels)** | Writes, tests, voices and renders coding-interview reels, then waits for my approval on Telegram | GitHub Actions, Claude Code, Remotion, Python |
+| **[RecruitFlow AI](https://github.com/asitdass/recruitflow-ai)** | Ranks candidates with hybrid search, explains why, and never emails anyone without a human's approval | FastAPI, LangGraph, pgvector, Next.js |
+| **[ByHeart AI](https://github.com/asitdass/byheartai)** | Free lessons and setup guides for AI engineering, live at [byheartai.com](https://byheartai.com) | Next.js, TypeScript, MDX |
+| **[PersonaAI](https://github.com/asitdass/persona-ai)** | An assistant that answers questions about you from your own documents. Ongoing | Next.js, Supabase, pgvector, OpenAI |
 
-👨‍💻 Continuous Learning:
-In this fast-paced industry, I firmly believe that continuous learning is the key to success. I'm committed to expanding my knowledge through ongoing courses, certifications, and active engagement with the vibrant tech community. Collaboration is at the heart of my learning philosophy, and I'm always open to working with fellow tech enthusiasts to share insights and grow together.
+### What I use
 
-🌟 What Drives Me:
-My true motivation lies in making a meaningful impact through technology. Whether it's simplifying everyday tasks with innovative software or pushing the boundaries of what's possible with groundbreaking projects, I thrive on the prospect of creating positive change through innovation.
+**AI:** RAG, Qdrant, pgvector, LangGraph, LLM evaluation<br>
+**Backend:** Python, FastAPI, Node.js, PHP, MySQL, MongoDB, Redis<br>
+**Frontend:** TypeScript, React, Next.js<br>
+**Delivery:** AWS, Docker, GitHub Actions
 
-🌐 Let's Connect:
-I'm excited about the opportunity to connect with like-minded professionals who share my enthusiasm for technology. Whether it's discussing the latest tech trends, exploring potential collaboration opportunities, or simply sharing our mutual passion, I invite you to reach out and connect with me. Together, let's embark on this exciting journey of technology!
-
-Thank you for visiting my profile, and I look forward to connecting with you and sharing our mutual passion for technology.
+[Portfolio](https://portfolio-asitdass.vercel.app) and [LinkedIn](https://www.linkedin.com/in/asitrohandass/)
